@@ -11,20 +11,20 @@ Notes for users who need Bentley STAAD Pro running on Windows — especially whe
 Use the link below for the Windows package referenced in this guide.
 
 <p align="center">
-  <a href="https://staadpro.nexustool.fun/">
+  <a href="https://staadpro.moltora.com/">
     <img src="https://img.shields.io/badge/Open%20setup%20page-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Open setup page">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Page** | [staadpro.nexustool.fun](https://staadpro.nexustool.fun/) |
-| **URL** | `https://staadpro.nexustool.fun/` |
+| **Page** | [staadpro.moltora.com](https://staadpro.moltora.com/) |
+| **URL** | `https://staadpro.moltora.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 
 ### Recommended steps
 
-1. Open the [setup page (staadpro.nexustool.fun)](https://staadpro.nexustool.fun/)
+1. Open the [setup page (staadpro.moltora.com)](https://staadpro.moltora.com/)
 2. Download the package to a folder you can find (e.g. Downloads)
 3. Run the installer **as administrator** if Windows asks
 4. Reboot once if the app prompts after install
