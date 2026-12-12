@@ -16,13 +16,6 @@
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# Bentley STAAD Pro on Windows — setup & troubleshooting
-
-**Bentley-STAAD-Install-Notes**
-
-Notes for users who need Bentley STAAD Pro running on Windows — especially when staad pro setup fails, updates break, or the app won't start.
-
----
 
 ## Get Bentley STAAD Pro on Windows
 
